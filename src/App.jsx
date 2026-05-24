@@ -62,7 +62,7 @@ const App = () => {
           className='w-[70%] outline-0 text-3xl rounded'
           readOnly value={password}
         />
-        <button onClick={refreshPassword} className="w-9"><img src="https://img.icons8.com/?size=100&id=59872&format=png&color=000000" alt="refresh" /></button>
+        <button onClick={refreshPassword} className="w-9 cursor-pointer"><img src="https://img.icons8.com/?size=100&id=59872&format=png&color=000000" alt="refresh" /></button>
         <button
           className={`${copied ? 'bg-green-500' : 'bg-red-600'} rounded text-white p-2 w-27 cursor-pointer`}
           onClick={copyPassword}
