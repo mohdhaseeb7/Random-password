@@ -54,12 +54,12 @@ const App = () => {
     <div
       className='flex flex-col items-center justify-center h-screen gap-7'
     >
-      <h2 className="flex align-start text-2xl">Password Generator:</h2>
+      <h2 className="flex align-start text-2xl">Password Generator :</h2>
       <div
         className='min-w-100 p-3 border border-gray-700 flex gap-8 rounded-lg'
       >
         <input type="text"
-          className='w-[70%] outline-0 text-3xl rounded'
+          className='w-[70%] outline-0 text-3xl rounded h-11'
           readOnly value={password}
         />
         <button onClick={refreshPassword} className="w-9 cursor-pointer"><img src="https://img.icons8.com/?size=100&id=59872&format=png&color=000000" alt="refresh" /></button>
